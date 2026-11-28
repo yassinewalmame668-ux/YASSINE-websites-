@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebStudio Maroc | Digital Agency</title>
+<meta name="description" content="WebStudio Maroc - تصميم مواقع احترافية">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#080d1b;--card:#121c32;--text:#f5f7ff;--muted:#aab8d0;--blue:#36c5ff;--purple:#9b76ff}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;transition:.3s}
+body.light{--bg:#edf3fb;--card:#fff;--text:#14213a;--muted:#52647d}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+header{height:76px;position:sticky;top:0;z-index:10;background:#0a1225ed;backdrop-filter:blur(15px);display:flex;justify-content:space-between;align-items:center;padding:0 7%;border-bottom:1px solid #ffffff15}
+.logo{font-size:22px;font-weight:bold;color:var(--blue)}
+nav{display:flex;gap:22px}
+nav a{color:#fff;font-size:14px}
+nav a:hover{color:var(--blue)}
+.actions{display:flex;gap:9px}
+.action{background:#1d2b47;color:white;border:1px solid #ffffff22;padding:8px 12px;border-radius:8px;cursor:pointer}
+.hero{min-height:610px;display:flex;align-items:center;padding:90px 9%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#542c9a70,transparent 38%),radial-gradient(ellipse at 10% 80%,#087cbd60,transparent 40%),linear-gradient(120deg,#090e20,#122343,#10152e)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.3;pointer-events:none}
+.hero:before{width:250px;height:250px;background:#39bfff;right:8%;top:20%}
+.hero:after{width:250px;height:250px;background:#a45aff;left:8%;bottom:10%}
+.hero-content{position:relative;z-index:1;max-width:760px}
+.pill{display:inline-block;padding:6px 15px;border:1px solid #36c5ff66;border-radius:30px;color:#5bd5ff;background:#36c5ff12}
+h1{font-size:clamp(37px,6vw,66px);line-height:1.25;margin:20px 0}
+.gradient{background:linear-gradient(90deg,#43d5ff,#a68aff);background-clip:text;color:transparent}
+.hero p{color:#c2cee0;font-size:18px;max-width:650px}
+.btn{display:inline-block;background:linear-gradient(100deg,#29c5ff,#8270ff);color:white;padding:12px 24px;border:0;border-radius:10px;font-weight:bold;cursor:pointer;margin:7px}
+.btn.outline{background:transparent;border:1px solid #48caff}
+section{padding:80px 8%}
+.heading{text-align:center;margin-bottom:38px}
+.heading h2{font-size:33px;color:var(--blue)}
+.heading p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid #7b9bc122;padding:25px;border-radius:17px;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:var(--blue)}
+.icon{font-size:37px}
+.card h3{margin:10px 0}
+.card p{color:var(--muted);font-size:14px}
+.price{font-size:23px;color:var(--blue);font-weight:bold;margin-top:13px}
+.dark-section{background:#0d1629}
+body.light .dark-section{background:#e1eaf7}
+.project{min-height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(140deg,#152b50,#29336a);border-radius:15px;padding:20px}
+.project span{font-size:45px}
+.project p{color:#d2dced}
+.calculator{max-width:600px;margin:auto;background:var(--card);padding:28px;border-radius:18px}
+label{display:block;margin:12px 0 5px}
+select,input,textarea{width:100%;padding:12px;background:var(--bg);color:var(--text);border:1px solid #7185a055;border-radius:9px}
+.result{margin-top:18px;background:#36c5ff18;padding:18px;border-radius:10px;color:var(--blue);font-size:22px}
+.contact{max-width:750px;margin:auto;background:var(--card);padding:28px;border-radius:18px}
+.contact a{display:block;background:#1a2943;color:white;padding:15px;margin:12px 0;border-radius:10px;direction:ltr;text-align:left;overflow-wrap:anywhere}
+.contact a:hover{background:#27436b}
+form button{width:100%}
+footer{text-align:center;padding:30px;background:#060b16;color:#aab8ce}
+footer strong{color:var(--blue)}
+#notice{color:var(--blue);margin-top:12px}
+@media(max-width:700px){
+header{height:auto;padding:13px 4%;flex-wrap:wrap;gap:12px}
+nav{order:3;width:100%;justify-content:center;gap:13px;flex-wrap:wrap}
+nav a{font-size:12px}
+.hero{min-height:520px;padding:65px 6%}
+section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✦ WebStudio Maroc</div>
+<nav>
+<a href="#home" data-ar="الرئيسية" data-fr="Accueil" data-en="Home">الرئيسية</a>
+<a href="#services" data-ar="الخدمات" data-fr="Services" data-en="Services">الخدمات</a>
+<a href="#projects" data-ar="أعمالنا" data-fr="Projets" data-en="Projects">أعمالنا</a>
+<a href="#calculator" data-ar="الأسعار" data-fr="Prix" data-en="Prices">الأسعار</a>
+<a href="#contact" data-ar="التواصل" data-fr="Contact" data-en="Contact">التواصل</a>
+</nav>
+<div class="actions">
+<button class="action" onclick="toggleTheme()">☀️</button>
+<select id="language" class="action" onchange="changeLanguage(this.value)" style="width:auto">
+<option value="ar">AR</option>
+<option value="fr">FR</option>
+<option value="en">EN</option>
+</select>
+</div>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="hero-content">
+<span class="pill">🚀 وكالة التصميم الرقمي</span>
+<h1>نحوّل أفكارك إلى <span class="gradient">تجربة رقمية مميزة</span></h1>
+<p>نصمم مواقع إلكترونية عصرية للمحلات والمشاريع الصغيرة. واجهات جذابة، تجربة سهلة وتصميم متوافق مع جميع الأجهزة.</p>
+<a href="#contact" class="btn">اطلب موقعك الآن ←</a>
+<a href="#projects" class="btn outline">اكتشف أعمالنا</a>
+</div>
+</div>
+
+<section id="services">
+<div class="heading"><h2>خدماتنا</h2><p>كل ما يحتاجه مشروعك في مكان واحد</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🌐</div><h3>تصميم المواقع</h3><p>مواقع احترافية ومتوافقة مع الهاتف والحاسوب.</p><div class="price">100 DH+</div></div>
+<div class="card"><div class="icon">🛒</div><h3>المتاجر الإلكترونية</h3><p>واجهات لعرض المنتجات والأسعار وطرق التواصل.</p><div class="price">150 DH+</div></div>
+<div class="card"><div class="icon">🎨</div><h3>التصميم الإبداعي</h3><p>تصاميم إعلانية وهوية بصرية للمشاريع.</p><div class="price">50 DH+</div></div>
+<div class="card"><div class="icon">📱</div><h3>تطوير الواجهات</h3><p>تحسين تجربة الاستخدام والتوافق مع الشاشات.</p><div class="price">حسب الطلب</div></div>
+</div>
+</section>
+
+<section class="dark-section" id="projects">
+<div class="heading"><h2>نماذج المشاريع</h2><p>نماذج تجريبية لتوضيح الخدمات</p></div>
+<div class="grid">
+<div class="project"><span>🍔</span><h3>موقع مطعم</h3><p>قائمة الطعام والتواصل</p></div>
+<div class="project"><span>📱</span><h3>متجر الهواتف</h3><p>عرض الهواتف والإكسسوارات</p></div>
+<div class="project"><span>👕</span><h3>متجر الملابس</h3><p>كتالوج المنتجات</p></div>
+<div class="project"><span>💈</span><h3>صالون الحلاقة</h3><p>الخدمات والمواعيد</p></div>
+</div>
+</section>
+
+<section id="calculator">
+<div class="heading"><h2>حاسبة الأسعار</h2><p>اختار نوع الموقع لمعرفة الثمن التقديري</p></div>
+<div class="calculator">
+<label>نوع الخدمة</label>
+<select id="service" onchange="calculate()">
+<option value="100">موقع تعريفي بسيط</option>
+<option value="150">موقع لمحل تجاري</option>
+<option value="250">موقع متعدد الصفحات</option>
+<option value="300">واجهة متجر إلكتروني</option>
+</select>
+<label>إضافات اختيارية</label>
+<select id="extra" onchange="calculate()">
+<option value="0">بدون إضافات</option>
+<option value="30">معرض صور (+30 DH)</option>
+<option value="50">تصميم إضافي (+50 DH)</option>
+<option value="80">إضافتان (+80 DH)</option>
+</select>
+<div class="result">الثمن التقديري: <strong id="total">100</strong> DH</div>
+<p style="color:var(--muted);font-size:12px;margin-top:10px">الأثمنة تقديرية وقابلة للتغيير حسب متطلبات المشروع.</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="heading"><h2>تواصل معنا</h2><p>عندك فكرة؟ خلينا نحولوها لموقع جميل</p></div>
+<div class="contact">
+<a href="mailto:yassinewalmame143@gmail.com">✉️ yassinewalmame143@gmail.com</a>
+<a href="https://wa.me/212694712506" target="_blank">💬 WhatsApp: 0694712506</a>
+<a href="https://instagram.com/yassine__yw7/" target="_blank">📸 Instagram: @yassine__yw7</a>
+<form onsubmit="sendRequest(event)">
+<label>الاسم</label>
+<input id="name" required placeholder="اكتب اسمك">
+<label>نوع المشروع</label>
+<select id="request">
+<option>موقع لمحل</option>
+<option>متجر إلكتروني</option>
+<option>موقع شخصي</option>
+<option>خدمة تصميم</option>
+</select>
+<label>تفاصيل الطلب</label>
+<textarea id="details" rows="4" placeholder="اشرح لينا المشروع ديالك"></textarea>
+<button class="btn" type="submit">إرسال الطلب عبر WhatsApp</button>
+<p id="notice"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>✦ WebStudio Maroc</strong>
+<p>نصنع حضورك الرقمي بإبداع.</p>
+<p>© 2026 WebStudio Maroc</p>
+</footer>
+
+<script>
+function toggleTheme(){
+document.body.classList.toggle('light');
+}
+function calculate(){
+let a=Number(document.getElementById('service').value);
+let b=Number(document.getElementById('extra').value);
+document.getElementById('total').textContent=a+b;
+}
+function sendRequest(e){
+e.preventDefault();
+let n=document.getElementById('name').value;
+let s=document.getElementById('request').value;
+let d=document.getElementById('details').value;
+let msg="طلب جديد من WebStudio Maroc%0Aالاسم: "+encodeURIComponent(n)+"%0Aالمشروع: "+encodeURIComponent(s)+"%0Aالتفاصيل: "+encodeURIComponent(d);
+window.open("https://wa.me/212694712506?text="+msg,"_blank");
+}
+function changeLanguage(lang){
+let nav=document.querySelectorAll('nav a');
+nav.forEach(a=>a.textContent=a.dataset[lang]);
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+}
+</script>
+</body>
+</html>
